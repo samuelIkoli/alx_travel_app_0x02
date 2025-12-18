@@ -117,3 +117,7 @@ STATIC_ROOT = BASE_DIR / 'staticfiles'
 # DEFAULT PRIMARY KEY FIELD TYPE
 # -------------------
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+CHAPA_SECRET_KEY = env('CHAPA_SECRET_KEY')
+CHAPA_CALLBACK_URL = env('CHAPA_CALLBACK_URL', default='http://127.0.0.1:8000/api/payments/verify/')
+CHAPA_RETURN_URL = env('CHAPA_RETURN_URL', default='http://127.0.0.1:8000/')
